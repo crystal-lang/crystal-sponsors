@@ -1,4 +1,3 @@
-require "./sponsors_data"
 require "./opencollective/api"
 require "./opencollective/models"
 require "./db/db"
@@ -11,7 +10,7 @@ Dir.mkdir_p(data_dir)
 
 db             = SponsorsDB.connect
 opencollective = OpenCollective::API.new(team)
-sponsors       = DataSponsorsBuilder.new
+sponsors       = SponsorsBuilder.new
 date_of_grace  = Time.utc - 2.months
 
 history_map = OpenCollective::MemberHistory.load_all(db)

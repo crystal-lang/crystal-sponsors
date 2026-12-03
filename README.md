@@ -3,12 +3,11 @@ Track sponsors information from different sources. These scripts are supposed to
 
 ## Data files
 
-The _history files keep information about transactions and changes along the time.
-The <sponsorship_platform>.json aligns with the current structure the website uses to expose sponsor information.
-
 `bountysource.json` and `others.json` are maintained by hand (change them in a PR). `others.json` also accepts `overrides` entries that patch a sponsor from another source, and its amounts advance one monthly payment per elapsed month each time `main_export.cr` runs.
 
-`main_export.cr` merges all the sources into the CSVs the website consumes: `sponsors.csv` and `sponsor_logos_{corporate,gold,silver}.csv`. The `logo` column only has a URL for sponsors paying $75 or more; the website downloads the logos.
+`main_export.cr` merges all the sources into the CSVs the website consumes: `sponsors.csv` and `sponsor_logos_{corporate,gold,silver}.csv`.
+
+Logos: sponsors paying $75 or more keep the logo URL in the `*.json` files. `main_export.cr` downloads each one into `_data/logos/` (only PNG, JPEG, SVG and WebP, 1 MB at most; a file that already exists is reused) and writes the path the website uses, `sponsors/<name>.<ext>`, in the `logo` column. Logos of sponsors added by hand should also be stored in `_data/logos/`. To replace a logo, delete its file and run the export again.
 
 ## Open collective
 
@@ -22,7 +21,7 @@ API is a bit opaque, there's is not transaction data, replaced that with recordi
 
 1. Every Monday the `weekly_sponsors_update` workflow runs the three scripts and opens a data PR.
 2. After a person merges it, `notify-website.yml` tells `crystal-lang/crystal-website` (event `sponsors-updated`, with the merge commit).
-3. The website downloads the CSVs at that commit and opens its own PR for review.
+3. The website downloads the CSVs and the logos at that commit and opens its own PR for review.
 
 Nothing is merged automatically. GitHub can start scheduled runs hours late.
 
