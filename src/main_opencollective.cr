@@ -1,6 +1,8 @@
+require "./sponsors"
 require "./opencollective/api"
 require "./opencollective/models"
 require "./db/db"
+
 
 team        = "crystal-lang"
 data_dir    = "_data"
