@@ -2,6 +2,21 @@ require "http/client"
 require "json"
 
 module OpenCollective
+  # Members that never made a payment (admins, some anonymous backers) come
+  # with `"lastTransactionAt": null`. We treat that as "a long time ago".
+  module LastTransactionTime
+    FORMAT = Time::Format.new("%Y-%m-%d %H:%M")
+
+    def self.from_json(pull : JSON::PullParser) : Time
+      if pull.kind.null?
+        pull.read_null
+        Time.unix(0)
+      else
+        FORMAT.from_json(pull)
+      end
+    end
+  end
+
   class Member
     include JSON::Serializable
 
@@ -19,8 +34,9 @@ module OpenCollective
     @[JSON::Field(converter: Time::Format.new("%Y-%m-%d %H:%M"))]
     property createdAt : Time
 
-    @[JSON::Field(converter: Time::Format.new("%Y-%m-%d %H:%M"))]
+    @[JSON::Field(converter: OpenCollective::LastTransactionTime)]
     property lastTransactionAt : Time
+    
   end
 
   class API
