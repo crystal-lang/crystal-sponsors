@@ -16,7 +16,7 @@ module OpenCollective
     property created_at : Time
     property last_transaction_at : Time
 
-    def initialize(member : Member)
+    def initialize(member : Member, last_transaction_at : Time)
       @name = member.name
       @type = member.type
       @role = member.role
@@ -28,7 +28,7 @@ module OpenCollective
       @total_donated = member.totalAmountDonated
       @last_transaction_amount = member.lastTransactionAmount
       @created_at = member.createdAt
-      @last_transaction_at = member.lastTransactionAt
+      @last_transaction_at = last_transaction_at
     end
 
     # Used by load_all to rebuild an instance from a DB row.
@@ -92,7 +92,7 @@ module OpenCollective
       SQL
     end
 
-    def update(member : Member)
+    def update(member : Member, last_transaction_at : Time)
       @type = member.type
       @role = member.role
       @is_active = member.isActive
@@ -102,7 +102,7 @@ module OpenCollective
       @image = member.image
       @total_donated = member.totalAmountDonated
       @last_transaction_amount = member.lastTransactionAmount
-      @last_transaction_at = member.lastTransactionAt
+      @last_transaction_at = last_transaction_at
     end
   end
 end
