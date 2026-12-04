@@ -23,16 +23,19 @@ opencollective.members.each do |member|
   downcase_name = member.name.downcase
   next if downcase_name == "incognito" || downcase_name == "guest" || downcase_name == ""
 
+  # Members who never paid come with a null lastTransactionAt
+  last_transaction_at = member.lastTransactionAt || next
+
   if existing = history_map[member.name]?
-    existing.update(member)
+    existing.update(member, last_transaction_at) 
   else
-    history_map[member.name] = OpenCollective::MemberHistory.new(member)
+    history_map[member.name] = OpenCollective::MemberHistory.new(member, last_transaction_at)
   end
 
   url = member.website || member.twitter || member.github
-  amount = member.isActive && member.lastTransactionAt > date_of_grace ? member.lastTransactionAmount : 0.0
+  amount = member.isActive && last_transaction_at > date_of_grace ? member.lastTransactionAmount : 0.0 
 
-  sponsors.add Sponsor.new(member.name, url, member.image, amount, member.totalAmountDonated, nil, member.createdAt, nil, member.lastTransactionAt)
+  sponsors.add Sponsor.new(member.name, url, member.image, amount, member.totalAmountDonated, nil, member.createdAt, nil, last_transaction_at)
 end
 
 history_map.values.each do |history|
