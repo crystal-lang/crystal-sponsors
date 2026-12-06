@@ -20,7 +20,8 @@ module OpenCollective
     property createdAt : Time
 
     @[JSON::Field(converter: Time::Format.new("%Y-%m-%d %H:%M"))]
-    property lastTransactionAt : Time
+    property lastTransactionAt : Time?
+    
   end
 
   class API
