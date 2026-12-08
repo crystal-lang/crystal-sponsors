@@ -1,5 +1,13 @@
 [
   {
+    "name": "Serkan Holat",
+    "url": "https://twitter.com/coni2k",
+    "last_payment": 34,
+    "time_last_payment": "Dec 3, 2026",
+    "all_time": 34,
+    "since": "Dec 3, 2026"
+  },
+  {
     "name": "Fameoria",
     "url": "https://fameoria.com/",
     "last_payment": 5,
@@ -40,8 +48,7 @@
   },
   {
     "name": "Snap Story Viewer",
-    "url": "https://snapstoryviewer.net/",
-    "last_payment": 5,
+    "last_payment": 0,
     "time_last_payment": "Oct 19, 2026",
     "all_time": 5,
     "since": "Oct 19, 2026"
@@ -56,8 +63,8 @@
   {
     "name": "NPN",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 15,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 20,
     "since": "Aug 29, 2026"
   },
   {
@@ -77,8 +84,8 @@
   {
     "name": "Liothen",
     "last_payment": 25,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 175,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 200,
     "since": "Apr 29, 2026"
   },
   {
@@ -92,22 +99,21 @@
     "name": "Buy.Fans",
     "url": "https://buy.fans/",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 40,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 45,
     "since": "Mar 19, 2026"
   },
   {
     "name": "Time.so",
     "url": "https://time.so/",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 40,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 45,
     "since": "Mar 17, 2026"
   },
   {
     "name": "ViewSnapStories",
-    "url": "https://viewsnapstories.com/",
-    "last_payment": 5,
+    "last_payment": 0,
     "time_last_payment": "Oct 22, 2026",
     "all_time": 20,
     "since": "Mar 2, 2026"
@@ -123,48 +129,48 @@
     "name": "Time Calculator",
     "url": "https://time.now/time/calculator/",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 45,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 50,
     "since": "Feb 18, 2026"
   },
   {
     "name": "SocialDawn",
     "url": "https://www.socialdawn.com/",
     "last_payment": 25,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 250,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 275,
     "since": "Feb 14, 2026"
   },
   {
     "name": "YouTube Downloader",
     "url": "https://orbitdownloader.com/youtube-downloader",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 50,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 55,
     "since": "Feb 5, 2026"
   },
   {
     "name": "Network Tools",
     "url": "https://gf.dev/",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 50,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 55,
     "since": "Feb 4, 2026"
   },
   {
     "name": "Calculators",
     "url": "https://calculator.now/",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 50,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 55,
     "since": "Feb 4, 2026"
   },
   {
     "name": "Wallpapers.Com",
     "url": "https://wallpapers.com/",
     "last_payment": 5,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 50,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 55,
     "since": "Feb 4, 2026"
   },
   {
@@ -199,8 +205,8 @@
     "name": "Releaf Medical Cannabis Glossary",
     "url": "https://releaf.co.uk/medical-cannabis-glossary",
     "last_payment": 75,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 825,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 900,
     "since": "Dec 23, 2025"
   },
   {
@@ -306,16 +312,16 @@
     "name": "Mercury Jets",
     "url": "https://www.mercuryjets.com",
     "last_payment": 25,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 425,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 450,
     "since": "Jul 1, 2025"
   },
   {
     "name": "Monarch Air Group",
     "url": "https://monarchairgroup.com/",
     "last_payment": 25,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 425,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 450,
     "since": "Jul 1, 2025"
   },
   {
@@ -573,8 +579,8 @@
   {
     "name": "Paulo Gabriel da Silveira Sarlo",
     "last_payment": 25,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 650,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 675,
     "since": "Sep 30, 2024"
   },
   {
@@ -630,8 +636,8 @@
     "name": "Automatio AI",
     "url": "https://automatio.ai/",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 146,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 151,
     "since": "Aug 23, 2024"
   },
   {
@@ -680,8 +686,8 @@
     "name": "Buy Instagram Followers & Likes",
     "url": "https://leofame.com/buy-instagram-followers",
     "last_payment": 25,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 700,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 725,
     "since": "Jun 28, 2024"
   },
   {
@@ -744,8 +750,8 @@
     "name": "Social followers",
     "url": "https://www.socialfollowers.uk/",
     "last_payment": 25,
-    "time_last_payment": "Nov 3, 2026",
-    "all_time": 750,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 775,
     "since": "Apr 19, 2024"
   },
   {
@@ -758,8 +764,8 @@
   {
     "name": "Todd Sundsted",
     "last_payment": 25,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 800,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 825,
     "since": "Apr 6, 2024"
   },
   {
@@ -780,8 +786,8 @@
     "name": "Fulgurance",
     "url": "https://github.com/fulgurance",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 165,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 170,
     "since": "Mar 6, 2024"
   },
   {
@@ -795,8 +801,8 @@
     "name": "SocialWick",
     "url": "https://www.socialwick.com/instagram/followers",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 245,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 250,
     "since": "Feb 14, 2024"
   },
   {
@@ -824,8 +830,8 @@
     "name": "Blastup",
     "url": "https://blastup.com/buy-instagram-likes",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 170,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 175,
     "since": "Jan 25, 2024"
   },
   {
@@ -908,8 +914,8 @@
   {
     "name": "Daniel Salazar",
     "last_payment": 10,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 360,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 370,
     "since": "Oct 15, 2023"
   },
   {
@@ -930,8 +936,8 @@
     "name": "Chudovo",
     "url": "https://chudovo.com/",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 160,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 165,
     "since": "Sep 22, 2023"
   },
   {
@@ -1084,8 +1090,8 @@
   {
     "name": "GOKI MORI",
     "last_payment": 1,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 48,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 49,
     "since": "Mar 16, 2023"
   },
   {
@@ -1106,8 +1112,8 @@
     "name": "Soc-Promotion",
     "url": "https://soc-promotion.com/instagram/likes",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 225,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 230,
     "since": "Mar 2, 2023"
   },
   {
@@ -1135,10 +1141,10 @@
   {
     "name": "Concentric",
     "url": "https://concentric.health",
-    "logo": "https://opencollective-production.s3.us-west-1.amazonaws.com/account-avatar/1a269f06-5b1d-4b02-8549-cc526d0af939/0be1310b-fba3-4c27-bb1f-f11657d27b1d.png",
+    "logo": "https://images.opencollective.com/concentric/c1d6400/logo.png",
     "last_payment": 150,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 3525,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 3675,
     "since": "Feb 2, 2023"
   },
   {
@@ -1192,9 +1198,10 @@
   },
   {
     "name": "Josephine Pfeiffer",
-    "last_payment": 0,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 930,
+    "url": "https://josie.lol/",
+    "last_payment": 25,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 955,
     "since": "Dec 16, 2022"
   },
   {
@@ -1210,13 +1217,6 @@
     "time_last_payment": "Jan 2, 2023",
     "all_time": 50,
     "since": "Dec 9, 2022"
-  },
-  {
-    "name": "Inkognito",
-    "last_payment": 0,
-    "time_last_payment": "Nov 27, 2022",
-    "all_time": 2,
-    "since": "Nov 27, 2022"
   },
   {
     "name": "Aviator Game",
@@ -1250,8 +1250,8 @@
     "name": "CasinoWizard",
     "url": "https://thecasinowizard.com/",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 240,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 245,
     "since": "Oct 19, 2022"
   },
   {
@@ -1341,8 +1341,8 @@
   {
     "name": "Sekeol Kim",
     "last_payment": 10,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 540,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 550,
     "since": "May 23, 2022"
   },
   {
@@ -1574,8 +1574,8 @@
     "name": "Mia Bennett",
     "url": "https://chillfox.com/",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 310,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 315,
     "since": "Oct 1, 2021"
   },
   {
@@ -1673,10 +1673,10 @@
   {
     "name": "PlaceOS",
     "url": "https://place.technology/",
-    "logo": "https://opencollective-production.s3.us-west-1.amazonaws.com/account-avatar/ecaab173-5e69-44e4-bc7f-3b5248253ae3/Place_Tech_500x500px.jpg",
+    "logo": "https://images.opencollective.com/placeos/7bace86/logo.png",
     "last_payment": 250,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 15250,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 15500,
     "since": "Jul 26, 2021"
   },
   {
@@ -1753,8 +1753,8 @@
     "name": "lowkey",
     "url": "https://www.kaffeinlabs.com/",
     "last_payment": 100,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 5345,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 5445,
     "since": "Jun 12, 2021"
   },
   {
@@ -1879,8 +1879,8 @@
   {
     "name": "Auttawut Wiriyakreng",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 340,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 345,
     "since": "Mar 25, 2021"
   },
   {
@@ -1936,8 +1936,8 @@
     "name": "Bromine0x23",
     "url": "https://twitter.com/bromine0x23",
     "last_payment": 10,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 620,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 630,
     "since": "Feb 27, 2021"
   },
   {
@@ -1985,8 +1985,8 @@
   {
     "name": "Werner Stein",
     "last_payment": 10,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 805,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 815,
     "since": "Jan 24, 2021"
   },
   {
@@ -2026,9 +2026,9 @@
   },
   {
     "name": "PrestoDoctor",
-    "last_payment": 0,
-    "time_last_payment": "Nov 2, 2026",
-    "all_time": 4515,
+    "last_payment": 1,
+    "time_last_payment": "Dec 2, 2026",
+    "all_time": 4516,
     "since": "Dec 28, 2020"
   },
   {
@@ -2154,8 +2154,8 @@
     "name": "Ricardo Tomasi",
     "url": "https://ricardo.cc/",
     "last_payment": 10,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 1480,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 1490,
     "since": "Oct 9, 2020"
   },
   {
@@ -2295,8 +2295,8 @@
     "name": "Matt Beck",
     "url": "https://mattrb.com/",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 380,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 385,
     "since": "Aug 7, 2020"
   },
   {
@@ -2345,8 +2345,8 @@
     "name": "Nobuaki Tanaka",
     "url": "https://twitter.com/tomerun",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 390,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 395,
     "since": "Jun 10, 2020"
   },
   {
@@ -2415,8 +2415,8 @@
   {
     "name": "Glen A-B",
     "last_payment": 10,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 925,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 945,
     "since": "May 5, 2020"
   },
   {
@@ -2452,8 +2452,8 @@
     "name": "Jared Smith",
     "url": "https://www.linkedin.com/in/jaredsmithse/",
     "last_payment": 5,
-    "time_last_payment": "Nov 1, 2026",
-    "all_time": 365,
+    "time_last_payment": "Dec 1, 2026",
+    "all_time": 370,
     "since": "Apr 6, 2020"
   },
   {
@@ -2620,7 +2620,8 @@
   },
   {
     "name": "Max Fierke",
-    "last_payment": 0,
+    "url": "https://www.maxfierke.com",
+    "last_payment": 25,
     "time_last_payment": "Dec 1, 2026",
     "all_time": 1875,
     "since": "Jul 21, 2019"
@@ -2754,7 +2755,7 @@
   {
     "name": "Blitline",
     "url": "https://www.blitline.com",
-    "logo": "https://opencollective-production.s3.us-west-1.amazonaws.com/935368c0-fe61-11e8-a43f-c3617d26bf4e.png",
+    "logo": "https://images.opencollective.com/blitline1/cefdb9a/logo.png",
     "last_payment": 75,
     "time_last_payment": "Nov 30, 2026",
     "all_time": 7275,
@@ -2763,7 +2764,7 @@
   {
     "name": "nditada",
     "last_payment": 0,
-    "time_last_payment": "Feb 11, 2025",
+    "time_last_payment": "Jan 15, 2026",
     "all_time": 30,
     "since": "Dec 12, 2018"
   }
