@@ -2,6 +2,7 @@ require "csv"
 require "json"
 require "log"
 require "./sponsors"
+require "./logos"
 
 # Merges every sponsor source into the CSVs the website consumes.
 
@@ -99,6 +100,8 @@ overrides.each do |sponsor|
 end
 
 all_sponsors.sort_by! { |s| {-s.last_payment, -s.all_time, s.since, s.name} }
+
+all_sponsors.map! { |sponsor| sponsor.copy_with(logo: Logos.resolve(sponsor.name, sponsor.logo)) }
 
 listed = all_sponsors.select(&.listed?)
 

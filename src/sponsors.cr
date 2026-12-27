@@ -1,4 +1,3 @@
-require "http/client"
 require "json"
 
 record Sponsor, name : String, url : String?, logo : String?, last_payment : Float64, all_time : Float64, currency : String?, since : Time, overrides : String?, time_last_payment : Time? do
@@ -103,7 +102,7 @@ class SponsorsBuilder
       Log.warn { "WARNING: Duplicate sponsor with name #{sponsor.name}." }
     end
 
-    sponsor.logo = download_logo(sponsor)
+    sponsor.logo = logo_for(sponsor)
     sponsor.url = nil if sponsor.last_payment < SHOW_URL_FROM
     @sponsors << sponsor
   end
@@ -116,45 +115,10 @@ class SponsorsBuilder
     end
   end
 
-  private def download_logo(sponsor)
-    logo = sponsor.logo
-    return nil unless logo
-    return nil if logo.blank?
-
-    # skip logo if below threshold
+  # Logos are only published for sponsors paying at least SHOW_LOGO_FROM.
+  # main_export.cr downloads them.
+  private def logo_for(sponsor)
     return nil if sponsor.last_payment < SHOW_LOGO_FROM
-
-    # reuse logo if one with name exist
-    logo_prefix = "sponsors/#{sponsor.name.downcase.gsub(/\W/, "_")}"
-    logos_dir = "#{__DIR__}/../assets/"
-
-    Dir["#{logos_dir}#{logo_prefix}.*"].each do |match|
-      return "#{logo_prefix}#{File.extname(match)}"
-    end
-
-    # download logo and keep extension from the content_type
-    HTTP::Client.get(logo) do |request|
-      puts "Downloading #{sponsor.name} logo: #{logo}"
-
-      ext = case request.content_type
-            when "image/jpeg"
-              "jpg"
-            when "image/png"
-              "png"
-            when "image/svg+xml"
-              "svg"
-            when "image/webp"
-              "webp"
-            else
-              puts "  WARNING: not implemented image type #{request.content_type}"
-              return nil
-            end
-
-      sponsor_logo = "#{logo_prefix}.#{ext}"
-      File.open("#{logos_dir}#{sponsor_logo}", "w") do |f|
-        IO.copy request.body_io, f
-      end
-      return sponsor_logo
-    end
+    sponsor.logo
   end
 end

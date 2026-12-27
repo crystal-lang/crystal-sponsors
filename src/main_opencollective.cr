@@ -1,7 +1,8 @@
-require "./sponsors_data"
+require "./sponsors"
 require "./opencollective/api"
 require "./opencollective/models"
 require "./db/db"
+
 
 team        = "crystal-lang"
 data_dir    = "_data"
@@ -11,7 +12,7 @@ Dir.mkdir_p(data_dir)
 
 db             = SponsorsDB.connect
 opencollective = OpenCollective::API.new(team)
-sponsors       = DataSponsorsBuilder.new
+sponsors       = SponsorsBuilder.new
 date_of_grace  = Time.utc - 2.months
 
 history_map = OpenCollective::MemberHistory.load_all(db)
